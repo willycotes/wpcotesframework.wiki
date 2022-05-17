@@ -79,18 +79,18 @@ Para que phpcs pueda funcionar bien en el proyecto, agregamos la siguiente confi
 
 1. Renombrar las siguientes tablas:
 
-	RENAME TABLE `wp_commentmeta` TO `myprefix_commentmeta`;
-	RENAME TABLE `wp_comments` TO `myprefix_comments`;
-	RENAME TABLE `wp_links` TO `myprefix_links`;
-	RENAME TABLE `wp_options` TO `myprefix_options`;
-	RENAME TABLE `wp_postmeta` TO `myprefix_postmeta`;
-	RENAME TABLE `wp_posts` TO `myprefix_posts`;
-	RENAME TABLE `wp_terms` TO `myprefix_terms`;
-	RENAME TABLE `wp_termmeta` TO `myprefix_termmeta`;
-	RENAME TABLE `wp_term_relationships` TO `myprefix_term_relationships`;
-	RENAME TABLE `wp_term_taxonomy` TO `myprefix_term_taxonomy`;
-	RENAME TABLE `wp_users` TO `myprefix_users`;
-	RENAME TABLE `wp_usermeta` TO `myprefix_usermeta`;
+		RENAME TABLE `wp_commentmeta` TO `myprefix_commentmeta`;
+		RENAME TABLE `wp_comments` TO `myprefix_comments`;
+		RENAME TABLE `wp_links` TO `myprefix_links`;
+		RENAME TABLE `wp_options` TO `myprefix_options`;
+		RENAME TABLE `wp_postmeta` TO `myprefix_postmeta`;
+		RENAME TABLE `wp_posts` TO `myprefix_posts`;
+		RENAME TABLE `wp_terms` TO `myprefix_terms`;
+		RENAME TABLE `wp_termmeta` TO `myprefix_termmeta`;
+		RENAME TABLE `wp_term_relationships` TO `myprefix_term_relationships`;
+		RENAME TABLE `wp_term_taxonomy` TO `myprefix_term_taxonomy`;
+		RENAME TABLE `wp_users` TO `myprefix_users`;
+		RENAME TABLE `wp_usermeta` TO `myprefix_usermeta`;
 
 2. Cambiar los prefijos almacenados como valores en las siguientes tablas:
 
